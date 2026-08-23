@@ -212,10 +212,10 @@ nav.main-nav a.active {
 
 .hero-stats {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 16px;
   margin-top: 48px;
-  max-width: 480px;
+  max-width: 320px;
 }
 
 .hero-stats div {
